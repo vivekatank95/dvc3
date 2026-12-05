@@ -1,0 +1,5 @@
+outs:
+- md5: e2eaeb1e33fa24a11757fc254f9af39b
+  size: 18
+  hash: md5
+  path: python.py
